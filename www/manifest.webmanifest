@@ -1,0 +1,11 @@
+{
+  "name": "Bolt Sort 3D",
+  "short_name": "Bolt Sort",
+  "description": "Portrait 3D hex nut & bolt color-sorting puzzle game.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161d38",
+  "theme_color": "#1d2445",
+  "lang": "tr"
+}
